@@ -1,0 +1,8 @@
+D:\System Projects\Todo\backend\TodoApp.API\obj\Debug\net10.0\TodoApp.API.csproj.AssemblyReference.cache
+D:\System Projects\Todo\backend\TodoApp.API\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\System Projects\Todo\backend\TodoApp.API\obj\Debug\net10.0\TodoApp.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\System Projects\Todo\backend\TodoApp.API\obj\Debug\net10.0\TodoApp.API.AssemblyInfoInputs.cache
+D:\System Projects\Todo\backend\TodoApp.API\obj\Debug\net10.0\TodoApp.API.AssemblyInfo.cs
+D:\System Projects\Todo\backend\TodoApp.API\obj\Debug\net10.0\TodoApp.API.csproj.CoreCompileInputs.cache
+D:\System Projects\Todo\backend\TodoApp.API\obj\Debug\net10.0\TodoApp.API.MvcApplicationPartsAssemblyInfo.cache
+D:\System Projects\Todo\backend\TodoApp.API\obj\Debug\net10.0\TodoApp.API.MvcApplicationPartsAssemblyInfo.cs

@@ -1,0 +1,11 @@
+D:\System Projects\Todo\backend\TodoApp.Services\bin\Debug\net10.0\TodoApp.Services.deps.json
+D:\System Projects\Todo\backend\TodoApp.Services\bin\Debug\net10.0\TodoApp.Services.dll
+D:\System Projects\Todo\backend\TodoApp.Services\bin\Debug\net10.0\TodoApp.Services.pdb
+D:\System Projects\Todo\backend\TodoApp.Services\obj\Debug\net10.0\TodoApp.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\System Projects\Todo\backend\TodoApp.Services\obj\Debug\net10.0\TodoApp.Services.AssemblyInfoInputs.cache
+D:\System Projects\Todo\backend\TodoApp.Services\obj\Debug\net10.0\TodoApp.Services.AssemblyInfo.cs
+D:\System Projects\Todo\backend\TodoApp.Services\obj\Debug\net10.0\TodoApp.Services.csproj.CoreCompileInputs.cache
+D:\System Projects\Todo\backend\TodoApp.Services\obj\Debug\net10.0\TodoApp.Services.dll
+D:\System Projects\Todo\backend\TodoApp.Services\obj\Debug\net10.0\refint\TodoApp.Services.dll
+D:\System Projects\Todo\backend\TodoApp.Services\obj\Debug\net10.0\TodoApp.Services.pdb
+D:\System Projects\Todo\backend\TodoApp.Services\obj\Debug\net10.0\ref\TodoApp.Services.dll

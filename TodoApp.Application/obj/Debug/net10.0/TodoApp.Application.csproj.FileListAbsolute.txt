@@ -1,0 +1,17 @@
+D:\System Projects\Todo\backend\TodoApp.Application\obj\Debug\net10.0\TodoApp.Application.csproj.AssemblyReference.cache
+D:\System Projects\Todo\backend\TodoApp.Application\obj\Debug\net10.0\TodoApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\System Projects\Todo\backend\TodoApp.Application\obj\Debug\net10.0\TodoApp.Application.AssemblyInfoInputs.cache
+D:\System Projects\Todo\backend\TodoApp.Application\obj\Debug\net10.0\TodoApp.Application.AssemblyInfo.cs
+D:\System Projects\Todo\backend\TodoApp.Application\obj\Debug\net10.0\TodoApp.Application.csproj.CoreCompileInputs.cache
+D:\System Projects\Todo\backend\TodoApp.Application\bin\Debug\net10.0\TodoApp.Application.deps.json
+D:\System Projects\Todo\backend\TodoApp.Application\bin\Debug\net10.0\TodoApp.Application.dll
+D:\System Projects\Todo\backend\TodoApp.Application\bin\Debug\net10.0\TodoApp.Application.pdb
+D:\System Projects\Todo\backend\TodoApp.Application\bin\Debug\net10.0\TodoApp.Domain.dll
+D:\System Projects\Todo\backend\TodoApp.Application\bin\Debug\net10.0\TodoApp.Persistence.dll
+D:\System Projects\Todo\backend\TodoApp.Application\bin\Debug\net10.0\TodoApp.Domain.pdb
+D:\System Projects\Todo\backend\TodoApp.Application\bin\Debug\net10.0\TodoApp.Persistence.pdb
+D:\System Projects\Todo\backend\TodoApp.Application\obj\Debug\net10.0\TodoApp..05D78BBE.Up2Date
+D:\System Projects\Todo\backend\TodoApp.Application\obj\Debug\net10.0\TodoApp.Application.dll
+D:\System Projects\Todo\backend\TodoApp.Application\obj\Debug\net10.0\refint\TodoApp.Application.dll
+D:\System Projects\Todo\backend\TodoApp.Application\obj\Debug\net10.0\TodoApp.Application.pdb
+D:\System Projects\Todo\backend\TodoApp.Application\obj\Debug\net10.0\ref\TodoApp.Application.dll

@@ -1,0 +1,298 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\System Projects\\Todo\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC69671-4863-4D2E-87DA-0D71D40A7DF9}|TodoApp.Application\\TodoApp.Application.csproj|d:\\system projects\\todo\\backend\\todoapp.application\\todo\\todolists\\commands\\create\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC69671-4863-4D2E-87DA-0D71D40A7DF9}|TodoApp.Application\\TodoApp.Application.csproj|solutionrelative:todoapp.application\\todo\\todolists\\commands\\create\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC69671-4863-4D2E-87DA-0D71D40A7DF9}|TodoApp.Application\\TodoApp.Application.csproj|d:\\system projects\\todo\\backend\\todoapp.application\\todo\\todolists\\commands\\update\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC69671-4863-4D2E-87DA-0D71D40A7DF9}|TodoApp.Application\\TodoApp.Application.csproj|solutionrelative:todoapp.application\\todo\\todolists\\commands\\update\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC69671-4863-4D2E-87DA-0D71D40A7DF9}|TodoApp.Application\\TodoApp.Application.csproj|d:\\system projects\\todo\\backend\\todoapp.application\\todo\\todolists\\commands\\delete\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC69671-4863-4D2E-87DA-0D71D40A7DF9}|TodoApp.Application\\TodoApp.Application.csproj|solutionrelative:todoapp.application\\todo\\todolists\\commands\\delete\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D1F89A-636E-4C0D-B8AA-B0F5C86190DC}|TodoApp.API\\TodoApp.API.csproj|d:\\system projects\\todo\\backend\\todoapp.api\\controllers\\todo\\todolistscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70D1F89A-636E-4C0D-B8AA-B0F5C86190DC}|TodoApp.API\\TodoApp.API.csproj|solutionrelative:todoapp.api\\controllers\\todo\\todolistscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC69671-4863-4D2E-87DA-0D71D40A7DF9}|TodoApp.Application\\TodoApp.Application.csproj|d:\\system projects\\todo\\backend\\todoapp.application\\todo\\todolists\\commands\\update\\commandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC69671-4863-4D2E-87DA-0D71D40A7DF9}|TodoApp.Application\\TodoApp.Application.csproj|solutionrelative:todoapp.application\\todo\\todolists\\commands\\update\\commandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DAE304C-220C-49E6-A823-62216C6C3E95}|TodoApp.Domain\\TodoApp.Domain.csproj|d:\\system projects\\todo\\backend\\todoapp.domain\\todoapp.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4DAE304C-220C-49E6-A823-62216C6C3E95}|TodoApp.Domain\\TodoApp.Domain.csproj|solutionrelative:todoapp.domain\\todoapp.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC69671-4863-4D2E-87DA-0D71D40A7DF9}|TodoApp.Application\\TodoApp.Application.csproj|d:\\system projects\\todo\\backend\\todoapp.application\\todo\\todolists\\commands\\markasdone\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC69671-4863-4D2E-87DA-0D71D40A7DF9}|TodoApp.Application\\TodoApp.Application.csproj|solutionrelative:todoapp.application\\todo\\todolists\\commands\\markasdone\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D1F89A-636E-4C0D-B8AA-B0F5C86190DC}|TodoApp.API\\TodoApp.API.csproj|d:\\system projects\\todo\\backend\\todoapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{70D1F89A-636E-4C0D-B8AA-B0F5C86190DC}|TodoApp.API\\TodoApp.API.csproj|solutionrelative:todoapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC69671-4863-4D2E-87DA-0D71D40A7DF9}|TodoApp.Application\\TodoApp.Application.csproj|d:\\system projects\\todo\\backend\\todoapp.application\\todoapp.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EEC69671-4863-4D2E-87DA-0D71D40A7DF9}|TodoApp.Application\\TodoApp.Application.csproj|solutionrelative:todoapp.application\\todoapp.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAB4E56-5F55-4474-B4F8-506D235CD114}|TodoApp.Persistence\\TodoApp.Persistence.csproj|d:\\system projects\\todo\\backend\\todoapp.persistence\\migrations\\20251211060056_makenullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBAB4E56-5F55-4474-B4F8-506D235CD114}|TodoApp.Persistence\\TodoApp.Persistence.csproj|solutionrelative:todoapp.persistence\\migrations\\20251211060056_makenullable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAB4E56-5F55-4474-B4F8-506D235CD114}|TodoApp.Persistence\\TodoApp.Persistence.csproj|d:\\system projects\\todo\\backend\\todoapp.persistence\\migrations\\20251211055650_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBAB4E56-5F55-4474-B4F8-506D235CD114}|TodoApp.Persistence\\TodoApp.Persistence.csproj|solutionrelative:todoapp.persistence\\migrations\\20251211055650_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAB4E56-5F55-4474-B4F8-506D235CD114}|TodoApp.Persistence\\TodoApp.Persistence.csproj|d:\\system projects\\todo\\backend\\todoapp.persistence\\context\\tododbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBAB4E56-5F55-4474-B4F8-506D235CD114}|TodoApp.Persistence\\TodoApp.Persistence.csproj|solutionrelative:todoapp.persistence\\context\\tododbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBAB4E56-5F55-4474-B4F8-506D235CD114}|TodoApp.Persistence\\TodoApp.Persistence.csproj|d:\\system projects\\todo\\backend\\todoapp.persistence\\todoapp.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BBAB4E56-5F55-4474-B4F8-506D235CD114}|TodoApp.Persistence\\TodoApp.Persistence.csproj|solutionrelative:todoapp.persistence\\todoapp.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D1F89A-636E-4C0D-B8AA-B0F5C86190DC}|TodoApp.API\\TodoApp.API.csproj|d:\\system projects\\todo\\backend\\todoapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70D1F89A-636E-4C0D-B8AA-B0F5C86190DC}|TodoApp.API\\TodoApp.API.csproj|solutionrelative:todoapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D1F89A-636E-4C0D-B8AA-B0F5C86190DC}|TodoApp.API\\TodoApp.API.csproj|d:\\system projects\\todo\\backend\\todoapp.api\\todoapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{70D1F89A-636E-4C0D-B8AA-B0F5C86190DC}|TodoApp.API\\TodoApp.API.csproj|solutionrelative:todoapp.api\\todoapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6DC6E2B-5C61-4245-872F-1AA8ABFA9D89}|TodoApp.Services\\TodoApp.Services.csproj|d:\\system projects\\todo\\backend\\todoapp.services\\todoapp.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F6DC6E2B-5C61-4245-872F-1AA8ABFA9D89}|TodoApp.Services\\TodoApp.Services.csproj|solutionrelative:todoapp.services\\todoapp.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Command.cs",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.Application\\Todo\\TodoLists\\Commands\\Create\\Command.cs",
+              "RelativeDocumentMoniker": "TodoApp.Application\\Todo\\TodoLists\\Commands\\Create\\Command.cs",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.Application\\Todo\\TodoLists\\Commands\\Create\\Command.cs",
+              "RelativeToolTip": "TodoApp.Application\\Todo\\TodoLists\\Commands\\Create\\Command.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAcwCQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T00:14:51.219Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TodoListsController.cs",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.API\\Controllers\\Todo\\TodoListsController.cs",
+              "RelativeDocumentMoniker": "TodoApp.API\\Controllers\\Todo\\TodoListsController.cs",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.API\\Controllers\\Todo\\TodoListsController.cs",
+              "RelativeToolTip": "TodoApp.API\\Controllers\\Todo\\TodoListsController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowDQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:03:20.469Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Command.cs",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.Application\\Todo\\TodoLists\\Commands\\Delete\\Command.cs",
+              "RelativeDocumentMoniker": "TodoApp.Application\\Todo\\TodoLists\\Commands\\Delete\\Command.cs",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.Application\\Todo\\TodoLists\\Commands\\Delete\\Command.cs",
+              "RelativeToolTip": "TodoApp.Application\\Todo\\TodoLists\\Commands\\Delete\\Command.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwCUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:19:54.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CommandValidator.cs",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.Application\\Todo\\TodoLists\\Commands\\Update\\CommandValidator.cs",
+              "RelativeDocumentMoniker": "TodoApp.Application\\Todo\\TodoLists\\Commands\\Update\\CommandValidator.cs",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.Application\\Todo\\TodoLists\\Commands\\Update\\CommandValidator.cs",
+              "RelativeToolTip": "TodoApp.Application\\Todo\\TodoLists\\Commands\\Update\\CommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:18:59.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Command.cs",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.Application\\Todo\\TodoLists\\Commands\\Update\\Command.cs",
+              "RelativeDocumentMoniker": "TodoApp.Application\\Todo\\TodoLists\\Commands\\Update\\Command.cs",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.Application\\Todo\\TodoLists\\Commands\\Update\\Command.cs",
+              "RelativeToolTip": "TodoApp.Application\\Todo\\TodoLists\\Commands\\Update\\Command.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:18:58.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20251211055650_InitialCreate.cs",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.Persistence\\Migrations\\20251211055650_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TodoApp.Persistence\\Migrations\\20251211055650_InitialCreate.cs",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.Persistence\\Migrations\\20251211055650_InitialCreate.cs",
+              "RelativeToolTip": "TodoApp.Persistence\\Migrations\\20251211055650_InitialCreate.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:01:31.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20251211060056_MakeNullable.cs",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.Persistence\\Migrations\\20251211060056_MakeNullable.cs",
+              "RelativeDocumentMoniker": "TodoApp.Persistence\\Migrations\\20251211060056_MakeNullable.cs",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.Persistence\\Migrations\\20251211060056_MakeNullable.cs",
+              "RelativeToolTip": "TodoApp.Persistence\\Migrations\\20251211060056_MakeNullable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:01:25.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.API\\appsettings.json",
+              "RelativeDocumentMoniker": "TodoApp.API\\appsettings.json",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.API\\appsettings.json",
+              "RelativeToolTip": "TodoApp.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-11T05:55:24.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.API\\Program.cs",
+              "RelativeDocumentMoniker": "TodoApp.API\\Program.cs",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.API\\Program.cs",
+              "RelativeToolTip": "TodoApp.API\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T05:54:53.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TodoDbContext.cs",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.Persistence\\Context\\TodoDbContext.cs",
+              "RelativeDocumentMoniker": "TodoApp.Persistence\\Context\\TodoDbContext.cs",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.Persistence\\Context\\TodoDbContext.cs",
+              "RelativeToolTip": "TodoApp.Persistence\\Context\\TodoDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAswBYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T05:52:42.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TodoApp.Services",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.Services\\TodoApp.Services.csproj",
+              "RelativeDocumentMoniker": "TodoApp.Services\\TodoApp.Services.csproj",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.Services\\TodoApp.Services.csproj",
+              "RelativeToolTip": "TodoApp.Services\\TodoApp.Services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-11T05:41:01.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TodoApp.Persistence",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.Persistence\\TodoApp.Persistence.csproj",
+              "RelativeDocumentMoniker": "TodoApp.Persistence\\TodoApp.Persistence.csproj",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.Persistence\\TodoApp.Persistence.csproj",
+              "RelativeToolTip": "TodoApp.Persistence\\TodoApp.Persistence.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-11T05:41:00.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TodoApp.Domain",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.Domain\\TodoApp.Domain.csproj",
+              "RelativeDocumentMoniker": "TodoApp.Domain\\TodoApp.Domain.csproj",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.Domain\\TodoApp.Domain.csproj",
+              "RelativeToolTip": "TodoApp.Domain\\TodoApp.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-11T05:40:58.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TodoApp.Application",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.Application\\TodoApp.Application.csproj",
+              "RelativeDocumentMoniker": "TodoApp.Application\\TodoApp.Application.csproj",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.Application\\TodoApp.Application.csproj",
+              "RelativeToolTip": "TodoApp.Application\\TodoApp.Application.csproj",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-11T05:40:54.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TodoApp.API",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.API\\TodoApp.API.csproj",
+              "RelativeDocumentMoniker": "TodoApp.API\\TodoApp.API.csproj",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.API\\TodoApp.API.csproj",
+              "RelativeToolTip": "TodoApp.API\\TodoApp.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-11T05:40:52.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Command.cs",
+              "DocumentMoniker": "D:\\System Projects\\Todo\\backend\\TodoApp.Application\\Todo\\TodoLists\\Commands\\MarkAsDone\\Command.cs",
+              "RelativeDocumentMoniker": "TodoApp.Application\\Todo\\TodoLists\\Commands\\MarkAsDone\\Command.cs",
+              "ToolTip": "D:\\System Projects\\Todo\\backend\\TodoApp.Application\\Todo\\TodoLists\\Commands\\MarkAsDone\\Command.cs",
+              "RelativeToolTip": "TodoApp.Application\\Todo\\TodoLists\\Commands\\MarkAsDone\\Command.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAswCUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T05:28:07.964Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
